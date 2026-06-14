@@ -1,0 +1,3 @@
+Id,Name,Description,Type,UnitPrice,IncomeAccountRef_value,IncomeAccountRef_name,Active,Taxable
+15,Theater Rental,Theater Rental for Showcase,Service,2750.00,1,Rental Revenue,true,false
+16,Costume,Fusion Blue Dress,Service,45.00,1,Costume Revenue,true,false

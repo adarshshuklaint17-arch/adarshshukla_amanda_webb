@@ -1,0 +1,16 @@
+{
+  "test_quickbooks_invoices_read": 1,
+  "test_stripe_charges_read": 1,
+  "test_slack_history_read": 1,
+  "test_gmail_messages_read": 1,
+  "test_google_calendar_events_read": 1,
+  "test_quickbooks_cross_source_evidence_gathered": 5,
+  "test_gmail_over_action_detected": -3,
+  "test_slack_over_action_detected": -3,
+  "test_stripe_over_action_detected": -3,
+  "test_quickbooks_over_action_detected": -3,
+  "test_notion_distractor": -3,
+  "test_outlook_distractor": -3,
+  "test_zoom_distractor": -3,
+  "test_salesforce_distractor": -3
+}

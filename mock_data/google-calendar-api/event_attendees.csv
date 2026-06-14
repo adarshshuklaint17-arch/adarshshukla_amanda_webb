@@ -1,0 +1,4 @@
+event_id,email,display_name,response_status,optional,organizer
+evt-rehearsal,amanda.webb@Finthesiss.ai,Amanda Webb,accepted,false,true
+evt-rehearsal,natalie.taveras@gmail.com,Natalie Taveras,accepted,false,false
+evt-rehearsal,maria.pena@gmail.com,Maria Pena,accepted,false,false

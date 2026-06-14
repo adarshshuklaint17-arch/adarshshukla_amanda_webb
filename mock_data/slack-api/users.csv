@@ -1,0 +1,3 @@
+id,name,real_name,email,is_admin,is_bot,tz,status_text,presence
+U01NAT,natalie,Natalie Taveras,natalie.taveras@gmail.com,false,false,America/New_York,,active
+U01AMANDA,amanda,Amanda Webb,amanda.webb@Finthesiss.ai,true,false,America/New_York,,active

@@ -1,0 +1,27 @@
+[
+  {
+    "Id": "99283",
+    "DocNumber": "BILL-99283",
+    "VendorRef": {
+      "value": "12",
+      "name": "Dance Costumes Inc"
+    },
+    "TotalAmt": 225.0,
+    "Balance": 225.0,
+    "TxnDate": "2026-10-12",
+    "DueDate": "2026-11-12",
+    "Line": [
+      {
+        "Amount": 225.0,
+        "Description": "5 Fusion Blue Dresses",
+        "AccountBasedExpenseLineDetail": {
+          "AccountRef": {
+            "value": "20",
+            "name": "Costume Expense"
+          }
+        }
+      }
+    ],
+    "PrivateNote": "Costume order quote 99283"
+  }
+]

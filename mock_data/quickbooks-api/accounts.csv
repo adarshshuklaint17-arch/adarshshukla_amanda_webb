@@ -1,0 +1,3 @@
+Id,Name,AccountType,AccountSubType,CurrentBalance,Active,Classification,Description
+20,Costume Expense,Expense,AdvertisingExpense,0.00,true,Expense,Costumes expense account
+21,Rental Revenue,Revenue,SalesOfProductIncome,0.00,true,Revenue,Theater rental revenue

@@ -1,0 +1,8 @@
+Transaction ID	Date	Item Purchased	Payment Method	Gross Amount ($)	Fee ($)	Net Amount ($)
+SQ-10029	2026-01-05	Single Class Card	Visa	18.0	0.54	17.46
+SQ-10030	2026-01-08	5 Class Pack	Mastercard	85.0	2.55	82.45
+SQ-10031	2026-01-12	Single Class Card	Amex	18.0	0.54	17.46
+SQ-10032	2026-01-15	10 Class Pack	Visa	160.0	4.8	155.2
+SQ-10033	2026-02-02	Single Class Card	Visa	18.0	0.54	17.46
+SQ-10034	2026-02-09	5 Class Pack	Mastercard	85.0	2.55	82.45
+SQ-10035	2026-02-16	Single Class Card	Visa	18.0	0.54	17.46

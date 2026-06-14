@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "883",
+    "DocNumber": "INV-2026-883",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Rhythm Dance Studio"
+    },
+    "TotalAmt": 2750.0,
+    "Balance": 1750.0,
+    "TxnDate": "2026-10-05",
+    "DueDate": "2026-11-10",
+    "Line": [
+      {
+        "Amount": 2750.0,
+        "Description": "Santander Performing Arts Pavilion - Fall Showcase Theater Rental",
+        "SalesItemLineDetail": {
+          "ItemRef": {
+            "name": "Theater Rental"
+          }
+        }
+      }
+    ],
+    "Status": "Partial"
+  }
+]

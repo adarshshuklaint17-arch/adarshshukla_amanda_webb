@@ -1,0 +1,23 @@
+[
+  {
+    "Id": "1001",
+    "CustomerRef": {
+      "value": "14",
+      "name": "Rhythm Dance Studio"
+    },
+    "TotalAmt": 1000.0,
+    "TxnDate": "2026-10-10",
+    "Line": [
+      {
+        "Amount": 1000.0,
+        "LinkedTxn": [
+          {
+            "TxnId": "883",
+            "TxnType": "Invoice"
+          }
+        ]
+      }
+    ],
+    "PrivateNote": "Deposit payment for Santander Theater rental"
+  }
+]

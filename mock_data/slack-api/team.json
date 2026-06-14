@@ -1,0 +1,9 @@
+{
+  "id": "T0DANCE",
+  "name": "Rhythm Dance Team",
+  "domain": "rhythmdance",
+  "email_domain": "rhythmdance.com",
+  "icon": {
+    "image_132": "https://avatars.example.com/team-dance.png"
+  }
+}

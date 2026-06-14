@@ -1,0 +1,2 @@
+id,customer,amount,currency,status,paid,refunded,amount_refunded,description,payment_intent,created
+ch_santander_dep,cus_amanda,100000,usd,succeeded,true,false,0,Deposit for Santander Performing Arts Pavilion Booking,pi_santander_dep,1791638400
